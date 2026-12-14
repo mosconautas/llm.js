@@ -7,9 +7,13 @@
     "author": "DouglasSerena",
     "description": "This is a template for creating llm for the mosconautas",
     "license": "GPL-3.0",
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
+    },
     "repository": {
         "type": "git",
-        "url": "git@github.com:mosconautas/llm.js.git"
+        "url": "git+https://github.com/mosconautas/llm.js.git"
     },
     "scripts": {
         "build": "tsc -p tsconfig.build.json",
@@ -34,5 +38,9 @@
         "@mosconautas/crypto": "^0.0.1-alpha.4",
         "@mosconautas/error": "^0.0.1-alpha.2",
         "zod": "^4.4.3"
+    },
+    "homepage": "https://github.com/mosconautas/llm.js#readme",
+    "bugs": {
+        "url": "https://github.com/mosconautas/llm.js/issues"
     }
 }
